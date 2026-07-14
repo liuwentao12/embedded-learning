@@ -1,0 +1,52 @@
+# Build outputs
+build/
+out/
+Debug/
+Release/
+*.o
+*.obj
+*.a
+*.so
+*.elf
+*.exe
+a.out
+
+# Editors and temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated device-tree and experiment outputs
+*.dtb
+/dsp/fft/fft_data.csv
+/dsp/fft/fft_result.png
+/dsp/low-pass-filter/noisy-sine/lpf_data.csv
+/dsp/low-pass-filter/noisy-sine/lpf_alpha_compare.png
+/dsp/low-pass-filter/step-response/lpf_step_response.csv
+/dsp/low-pass-filter/step-response/lpf_step_response.png
+/dsp/median-filter/median_data.csv
+/dsp/median-filter/median_result.png
+/dsp/moving-average-filter/data.csv
+/dsp/moving-average-filter/result.png
+/tinyml/sine-model/sine_model.tflite
+/tinyml/sine-model/sine_model_data.h
+
+# External source trees
+FreeRTOS-Kernel/
+
+# Common sensitive files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

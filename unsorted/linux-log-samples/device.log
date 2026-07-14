@@ -1,0 +1,5 @@
+info: boot ok
+warn: low battery
+error: ble failed
+info: retry
+error: wifi failed
