@@ -9,6 +9,10 @@ Release/
 *.so
 *.elf
 *.exe
+*.bin
+*.hex
+*.map
+*.ld
 a.out
 /c/ring-buffer/main
 
